@@ -34,9 +34,10 @@
 ### 🛠️ My Main Stack
 
 **Languages:** Java, Kotlin  
-**Frameworks & Runtime:** Spring Boot, Axon Framework  
+**Frameworks & Runtime:** Spring Boot 
 **Data:** PostgreSQL  
-**Infrastructure:** Kubernetes, Docker, GCP, AWS **Observability:** OpenTelemetry, Prometheus, Jaeger, Grafana  
+**Infrastructure:** Kubernetes, Docker, GCP, AWS
+**Observability:** OpenTelemetry, Prometheus, Jaeger, Grafana  
 **Practices:** DDD, Hexagonal Architecture, TDD, CI/CD
 
 I work with more than this, but these are the ones I know well enough to know their limits.
