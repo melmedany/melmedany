@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-09-01T08:20:00Z",
+    "lastUpdated": "2026-11-29T18:20:00Z",
     "url": "https://mohamedelmedany.dev/"
   },
   "basics": {
@@ -58,7 +58,15 @@
           "The focus was making the business visible through numbers. Not just infrastructure metrics, but the actual work the system does."
         ],
         "diagram": "direction: right\n\nServices: {\n  shape: rectangle\n}\n\nBusiness Metrics: {\n  shape: rectangle\n}\n\nOTel Collector: {\n  shape: rectangle\n}\n\nPrometheus: {\n  shape: cylinder\n}\n\nJaeger: {\n  shape: cylinder\n}\n\nGCP Dashboards: {\n  shape: rectangle\n}\n\nGCP Alert Policies: {\n  shape: rectangle\n}\n\nMS Teams: {\n  shape: rectangle\n}\n\nServices -> Business Metrics: {\n  label: \"instrumentation\"\n}\n\nBusiness Metrics -> OTel Collector: {\n  label: \"metrics\"\n}\n\nServices -> OTel Collector: {\n  label: \"traces\"\n}\n\nOTel Collector -> Prometheus\nOTel Collector -> Jaeger\n\nPrometheus -> GCP Dashboards\n\nJaeger -> GCP Dashboards: {\n  label: \"investigate\"\n  style.stroke-dash: 4\n}\n\nGCP Dashboards -> GCP Alert Policies\nGCP Alert Policies -> MS Teams",
-        "technologies": ["OpenTelemetry", "Prometheus", "Jaeger", "GCP", "Alert Policies", "Kotlin", "Axon Framework"]
+        "technologies": [
+          "OpenTelemetry",
+          "Prometheus",
+          "Jaeger",
+          "GCP",
+          "Alert Policies",
+          "Kotlin",
+          "Axon Framework"
+        ]
       },
       {
         "title": "Aligning Code with Business Reality",
@@ -78,7 +86,13 @@
           "The work was mostly refactoring and restructuring. Moving code to the right place. Naming things to match how the business talks about the work. Making implicit coupling explicit so it could be managed."
         ],
         "diagram": "direction: right\n\nBefore_header: {\n  shape: text\n  label: Before\n  style: {\n    font-size: 24\n    bold: true\n    fill: transparent\n    stroke: transparent\n  }\n}\n\nMonorepo: {shape: rectangle}\nModule_A: {shape: rectangle; label: Module A}\nModule_B: {shape: rectangle; label: Module B}\nModule_C: {shape: rectangle; label: Module C}\n\nMonorepo -> Module_A\nMonorepo -> Module_B\nMonorepo -> Module_C\nModule_A -> Module_B: {\n  label: hidden coupling\n  style: {\n    stroke-dash: 3\n  }\n}\nModule_B -> Module_C: {\n  label: hidden coupling\n  style: {\n    stroke-dash: 3\n  }\n}\n\nAfter_header: {\n  shape: text\n  label: After\n  style: {\n    font-size: 24\n    bold: true\n    fill: transparent\n    stroke: transparent\n  }\n}\n\nDomain_Centric_Monorepo: {shape: rectangle; label: Domain-Centric Monorepo}\nBounded_Context_1: {shape: rectangle; label: Bounded Context 1}\nBounded_Context_2: {shape: rectangle; label: Bounded Context 2}\nExternal_Systems: {shape: rectangle; label: External Systems}\n\nDomain_Centric_Monorepo -> Bounded_Context_1\nDomain_Centric_Monorepo -> Bounded_Context_2\nBounded_Context_1 -> External_Systems: {label: ports & adapters}\nBounded_Context_2 -> External_Systems: {label: ports & adapters}",
-        "technologies": ["Domain-Driven Design", "Hexagonal Architecture", "Kotlin", "Axon Framework", "PostgreSQL"]
+        "technologies": [
+          "Domain-Driven Design",
+          "Hexagonal Architecture",
+          "Kotlin",
+          "Axon Framework",
+          "PostgreSQL"
+        ]
       },
       {
         "title": "Scaling Customer Conversations",
@@ -98,7 +112,14 @@
           "The pattern was explicit. UI doesn't know about the 3rd party. 3rd party doesn't know about our domain. The gateway and adapter manage the translation."
         ],
         "diagram": "direction: right\n\n\"Chat UI\": {shape: rectangle}\n\"Routing & Enriching Gateway\": {shape: rectangle}\n\"Adapter Service\": {shape: rectangle}\n\"3rd Party Provider\": {shape: rectangle}\n\"Human Customer Service\": {shape: rectangle}\n\n\"Chat UI\" -> \"Routing & Enriching Gateway\": {label: HTTP}\n\"Routing & Enriching Gateway\" -> \"Adapter Service\"\n\"Adapter Service\" -> \"3rd Party Provider\": {label: \"API calls\"}\n\"Routing & Enriching Gateway\" -> \"Human Customer Service\": {label: \"fallback: on 3rd party unavailability\"}\n\"3rd Party Provider\" -> \"Adapter Service\": {label: responses}\n\"Adapter Service\" -> \"Routing & Enriching Gateway\": {label: \"enriched responses\"}\n\"Routing & Enriching Gateway\" -> \"Chat UI\": {label: messages}\n",
-        "technologies": ["Kotlin", "Java", "Event-Driven Architecture", "Adapter Pattern", "Kubernetes", "GCP"]
+        "technologies": [
+          "Kotlin",
+          "Java",
+          "Event-Driven Architecture",
+          "Adapter Pattern",
+          "Kubernetes",
+          "GCP"
+        ]
       }
     ]
   },
@@ -117,6 +138,19 @@
       ],
       "projectsLabel": "Client Projects",
       "projects": [
+        {
+          "company": "Vitestro",
+          "position": "Enterprise Integration Engineer",
+          "startDate": "2026-09",
+          "endDate": null,
+          "narrative": "At Vitestro I designed and delivered a production integration platform on <span class=\"skill-mention\">n8n</span> and <span class=\"skill-mention\">AWS</span>, fully provisioned with <span class=\"skill-mention\">OpenTofu</span>, connecting PLM, ERP/MES and service systems in an ISO 13485 environment. I built a <span class=\"skill-mention\">GitOps</span> pipeline in <span class=\"skill-mention\">GitLab CI/CD</span> where automated tests gate every workflow change before it reaches production. I work <span class=\"skill-mention\">spec-driven</span>, so the specifications double as handover documentation for the team continuing after me.",
+          "highlights": [
+            "Chose and built self-hosted n8n on AWS in Terraform, and won approval for the Business license to scale it",
+            "Designed GitOps promotion where tests gate every merge and DEV to PROD release is a controlled step",
+            "Integrated PLM, Jira, ERP/MES, GitLap projects, and other service systems with idempotent, loop-safe sync workflows",
+            "Specified IaC, workflows and CI/CD up front, so specs serve as implementation guide and handover docs"
+          ]
+        },
         {
           "company": "Kuehne+Nagel",
           "position": "Senior Software Engineer",
