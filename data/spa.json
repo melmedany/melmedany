@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-29T18:20:00Z",
+    "lastUpdated": "2026-12-05T00:08:00Z",
     "url": "https://mohamedelmedany.dev/"
   },
   "basics": {
@@ -40,6 +40,60 @@
       "Curious about how <span class=\"skill-mention\">AI-assisted development</span> fits into real workflows, not the hype. I believe good architecture is mostly about clarity and honesty. The rest follows."
     ],
     "caseStudies": [
+      {
+        "title": "Entered Once, Derived Everywhere",
+        "subtitle": "Enterprise Integration Platform",
+        "company": "Vitestro",
+        "impact": [
+          "Production enterprise integration platform live, provisioned entirely as code",
+          "Designed to host further integrations without new infrastructure",
+          "Specifications double as handover documentation for the team continuing the work"
+        ],
+        "problem": [
+          "Vitestro runs on SaaS systems, each the system of record for its own domain: PLM, ERP/MES, service management and issue tracking. Keeping them consistent meant manual re-entry, which is slow and error-prone in an ISO 13485 environment.",
+          "Point-to-point scripts would have solved one flow at a time and left nothing reusable, with no common place for error handling, credentials or traceability."
+        ],
+        "approach": [
+          "As a one-person team I designed a self-hosted <span class=\"skill-mention\">n8n</span> platform on <span class=\"skill-mention\">AWS</span> in queue mode, provisioned with <span class=\"skill-mention\">OpenTofu</span> and reviewed with the platform team that owns the AWS accounts. I made the case for the Business license that scaling needs.",
+          "n8n acts as the middleware: systems talk to the platform, not to each other, so each new flow reuses the same infrastructure, patterns and controls. The platform was specified up front, so the specifications double as documentation for the team that continues after me."
+        ],
+        "diagram": "direction: right\n\nplm: PLM\nerp: ERP / MES\nfsm: FSM\nanomaly: Anomaly tracker\nfuture: Further systems {style.stroke-dash: 4}\n\nplatform: Enterprise integration platform {\n  flows: Workflows {\n    mapping: Data mapping\n    idem: Idempotency\n    loop: Loop prevention\n  }\n  runtime: Queue-mode runtime {\n    main: Main\n    workers: Workers\n    main -> workers: queue\n  }\n  state: Managed state {\n    db: Aurora PostgreSQL {shape: cylinder}\n    cache: Valkey {shape: cylinder}\n    files: S3 binary data {shape: cylinder}\n  }\n  flows -> runtime: executed by\n  runtime -> state\n}\n\nplm <-> platform: REST\nerp <-> platform: REST\nfsm <-> platform: REST\nanomaly <-> platform: REST\nfuture <-> platform: {style.stroke-dash: 4}",
+        "technologies": [
+          "n8n",
+          "AWS",
+          "ECS Fargate",
+          "OpenTofu",
+          "Aurora PostgreSQL",
+          "ElastiCache Valkey"
+        ]
+      },
+      {
+        "title": "Changes That Pass Review Before They Reach Production",
+        "subtitle": "Trusted GitOps Promotion for Workflows",
+        "company": "Vitestro",
+        "impact": [
+          "Every workflow change is reviewed in a merge request and gated by automated tests",
+          "Credentials never reach Git: only placeholders are versioned",
+          "Production changes are approved, manual deployments, never edits in the production UI"
+        ],
+        "problem": [
+          "In a regulated environment a workflow that moves a released item or a quality record needs the same discipline as code: review, testing and a traceable history.",
+          "n8n's built-in source control did not meet these needs, and editing workflows in a production UI would not hold up in an audit."
+        ],
+        "approach": [
+          "I built a custom <span class=\"skill-mention\">GitOps</span> pipeline in <span class=\"skill-mention\">GitLab CI/CD</span>. Publishing a workflow in n8n opens a merge request with credential placeholders. <span class=\"skill-mention\">Postman</span> collections run against stubs from <span class=\"skill-mention\">WireMock</span>, so tests never touch real systems, and the merge is blocked unless they pass.",
+          "After the merge, the branch pipeline reruns the tests and offers a manual deploy to each environment through the n8n REST API, with the production environment protected. Test results are kept as pipeline artifacts."
+        ],
+        "diagram": "direction: right\n\ndev: AWS DEV account {\n  n8n: DEV environment {\n    publish: Publish workflow\n  }\n}\n\ngitlab: GitLab {\n  repo: Workflow repository {shape: cylinder}\n\n  mr: MR pipeline {\n    ci: Ephemeral test environment {\n      tests: Postman collections\n      n8n: \"n8n (ephemeral)\"\n      stubs: WireMock stubs\n      tests -> n8n: run\n      n8n -> stubs: external calls\n    }\n    gate: Merge gate {shape: diamond}\n    ci -> gate: pass or fail\n  }\n\n  branch: Branch pipeline {\n    retest: Re-run tests\n    deploy: Manual deploy {shape: diamond}\n    retest -> deploy\n  }\n\n  evidence: Test results {shape: cylinder}\n}\n\nprod: AWS PROD account {\n  n8n: \"PROD environment (protected)\"\n}\n\ndev.n8n.publish -> gitlab.repo: \"merge request\"\ngitlab.repo -> gitlab.mr.ci: \"affected workflows\"\ngitlab.mr.gate -> gitlab.branch.retest: \"merge only if green\"\ngitlab.mr.ci -> gitlab.evidence: evidence\ngitlab.branch.retest -> gitlab.evidence: evidence\ngitlab.branch.deploy -> dev.n8n: \"REST API import and publish\"\ngitlab.branch.deploy -> prod.n8n: \"REST API import and publish\"",
+        "technologies": [
+          "GitLab CI/CD",
+          "GitOps",
+          "n8n",
+          "Postman",
+          "WireMock",
+          "Bash"
+        ]
+      },
       {
         "title": "From Blind Spots to Production Resilience",
         "subtitle": "Application-Level Observability",
@@ -143,9 +197,9 @@
           "position": "Enterprise Integration Engineer",
           "startDate": "2026-09",
           "endDate": null,
-          "narrative": "At Vitestro I designed and delivered a production integration platform on <span class=\"skill-mention\">n8n</span> and <span class=\"skill-mention\">AWS</span>, fully provisioned with <span class=\"skill-mention\">OpenTofu</span>, connecting PLM, ERP/MES and service systems in an ISO 13485 environment. I built a <span class=\"skill-mention\">GitOps</span> pipeline in <span class=\"skill-mention\">GitLab CI/CD</span> where automated tests gate every workflow change before it reaches production. I work <span class=\"skill-mention\">spec-driven</span>, so the specifications double as handover documentation for the team continuing after me.",
+          "narrative": "At Vitestro I designed and delivered a production enterprise integration platform on <span class=\"skill-mention\">n8n</span> and <span class=\"skill-mention\">AWS</span>, fully provisioned with <span class=\"skill-mention\">OpenTofu</span>, connecting PLM, ERP/MES and service systems in an ISO 13485 environment. I built a <span class=\"skill-mention\">GitOps</span> pipeline in <span class=\"skill-mention\">GitLab CI/CD</span> where automated tests gate every workflow change before it reaches production. I work <span class=\"skill-mention\">specification-first</span>, so the specifications double as handover documentation for the team continuing after me.",
           "highlights": [
-            "Chose and built self-hosted n8n on AWS in Terraform, and won approval for the Business license to scale it",
+            "Chose and built self-hosted n8n on AWS, and won approval for the Business license to scale it",
             "Designed GitOps promotion where tests gate every merge and DEV to PROD release is a controlled step",
             "Integrated PLM, Jira, ERP/MES, GitLap projects, and other service systems with idempotent, loop-safe sync workflows",
             "Specified IaC, workflows and CI/CD up front, so specs serve as implementation guide and handover docs"

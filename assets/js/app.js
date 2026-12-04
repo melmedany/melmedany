@@ -1,19 +1,19 @@
 import { DiagramLoader } from './diagram-loader.js';
 
 class ResumeApp {
-    theme = 'dark';
+    theme = 'light';
 
     initTheme() {
         const saved = localStorage.getItem('resume-theme');
-        const preferred = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-        this.theme = saved || preferred;
+        // const preferred = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        this.theme = saved ?? this.theme;
         this.applyTheme();
 
         document.getElementById('themeToggle').addEventListener('click', async (event) => {
             const button = event.currentTarget;
             button.disabled = true;
 
-            this.theme = this.theme === 'dark' ? 'light' : 'dark';
+            this.theme = this.theme === 'dark' ? 'light' : 'dark'; // invert on click
             localStorage.setItem('resume-theme', this.theme);
 
             this.applyTheme();

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-29T18:20:00Z"
+    "lastUpdated": "2026-12-05T00:08:00Z"
   },
   "basics": {
     "name": "Mohamed Elmedany",
@@ -38,6 +38,7 @@
       "system_design": [
         "Distributed Systems",
         "Scalability & High Availability",
+        "Idempotency & loop prevention",
         "Resilience & Fault Tolerance",
         "Consistency Models"
       ],
@@ -59,7 +60,6 @@
       "cloud": [
         "GCP",
         "AWS",
-        "AWS CDK",
         "Kubernetes"
       ],
       "frameworks": [
@@ -70,8 +70,7 @@
         "Ktor",
         "Hibernate",
         "Axon",
-        "React",
-        "Vue.js"
+        "LangChain4j"
       ],
       "data": [
         "PostgreSQL",
@@ -81,7 +80,7 @@
       ],
       "devOps": [
         "Docker",
-        "Terraform",
+        "Terraform/OpenTofu",
         "Git",
         "Gitlab CI/CD",
         "Gradle",
@@ -94,12 +93,13 @@
         "Mockito",
         "JMeter",
         "TestContainers",
-        "Wiremock",
+        "WireMock",
         "Kotest"
       ],
       "messaging": [
         "Kafka",
         "Google Pub/Sub",
+        "Amazon SQS",
         "RabbitMQ",
         "ActiveMQ"
       ],
@@ -137,19 +137,18 @@
           "position": "Enterprise Integration Engineer",
           "startDate": "2026-09",
           "endDate": null,
-          "summary": "Designed and developed a production n8n integration platform on AWS for an ISO 13485 medical-device manufacturer, connecting PLM, ERP/MES and service systems via spec-driven, tested GitOps workflows, with documentation built for continuous handover.",
+          "summary": "Designed and developed a production enterprise integration platform on AWS for an ISO 13485 medical-device manufacturer, connecting PLM, ERP/MES and service systems via specification-first, tested GitOps workflows, with documentation built for continuous handover.",
           "highlights": [
-            "Architected and built self-hosted n8n on AWS: ECS Fargate queue mode, Aurora PostgreSQL Serverless v2, ElastiCache Valkey, S3 binary storage, all in OpenTofu",
+            "Architected and built self-hosted n8n on AWS: ECS Fargate queue mode, Aurora PostgreSQL Serverless v2, ElastiCache Valkey, S3 binary storage, all managed by OpenTofu",
             "Made the case for the n8n Business license, unlocking horizontally scalable queue-mode execution with S3 binary storage, environment variables, role-based access, extended workflow history, and much more values",
             "Designed a custom GitOps pipeline: publishing in n8n opens a GitLab MR with credential placeholders, tests gate the merge, and a manual stage promotes DEV to PROD across separate AWS environments",
             "Built CI testing in GitLab: ephemeral n8n, WireMock stubs and Postman CLI collections run on every MR and branch, with results kept as pipeline artifacts",
-            "Applied spec-driven development: IaC, workflows and CI/CD specified up front so a human or AI agent can implement them, with the specs doubling as handover documentation",
+            "Applied specification-first development: IaC, workflows and CI/CD specified up front so a human or AI agent can implement them, with the specs doubling as handover documentation",
             "Integrated PLM, Jira, ERP, GitLab projects, and other service systems with idempotent, loop-safe sync workflows"
           ],
           "technologies": [
             "Solution Architecture",
             "Solution Design",
-            "Spec-Driven Development",
             "n8n",
             "JavaScript",
             "Bash",

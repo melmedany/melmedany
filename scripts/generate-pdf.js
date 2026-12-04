@@ -56,15 +56,14 @@ function buildATSHtml(data) {
 
         const hasProjects = (w.projects || []).length > 0;
         const tech = (!hasProjects && w.technologies?.length)
-            ? `<p class="ats-tech"><strong>Technologies:</strong> ${w.technologies.join(', ')}</p>`
+            ? `<p class="ats-tech"><strong>Technologies:</strong> ${w.technologies.join(', ')}</p><br>`
             : '';
 
-        // NEW: render nested consultancy projects
         const projectsHtml = (w.projects || []).map(p => {
             const pEnd = p.endDate ? fmtDate(p.endDate) : 'Present';
             const pBullets = (p.highlights || []).map(h => `<li>${h}</li>`).join('');
             const pTech = p.technologies?.length
-                ? `<p class="ats-tech"><strong>Technologies:</strong> ${p.technologies.join(', ')}</p>`
+                ? `<p class="ats-tech"><strong>Technologies:</strong> ${p.technologies.join(', ')}</p><br>`
                 : '';
             return `
       <div class="ats-sub-job">
@@ -79,7 +78,7 @@ function buildATSHtml(data) {
         }).join('');
         const projectsBlock = projectsHtml
             ? `<div class="ats-sub-jobs-label">${w.projectsLabel || 'Client Projects'}</div>
-           <div class="ats-sub-jobs">${projectsHtml}</div>`
+           <div class="ats-sub-jobs">${projectsHtml}</div><br>`
             : '';
 
         return `
@@ -127,7 +126,6 @@ function buildATSHtml(data) {
   .ats-contact { font-size: 12px; color: #718096; }
   .ats-section { margin-bottom: 18px; }
   .ats-section-title { font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #059669; border-bottom: 1px solid #cbd5e0; padding-bottom: 3px; margin-bottom: 10px; }
-  .ats-job { margin-bottom: 14px; page-break-inside: avoid; }
   .ats-job-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; margin-bottom: 3px; }
   .ats-job-header strong { color: #1a1a2e; }
   .ats-dates { font-size: 11.5px; color: #718096; white-space: nowrap; }
