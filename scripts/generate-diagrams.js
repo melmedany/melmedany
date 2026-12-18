@@ -44,7 +44,7 @@ const darkOverrides = {
     N1: "#e0e0e0",   // text
     N2: "#b0b0b0",   // italics
     N3: "#808080",
-    N4: "#3a3a3a",   // diamond
+    N4: "#1f1f1f",   // diamond
     N5: "#2a2a2a",   // parallelogram, queue, hexagon
     N6: "#0a0a0a",   // PAGE background (outer canvas) — darker than N7
     N7: "#2a2a2a",   // rectangle/circle fill — distinct from N6
@@ -53,9 +53,9 @@ const darkOverrides = {
     B1: "#10b981",   // solid connections
     B2: "#34d399",   // dashed connections — lighter for visibility on dark
     B3: "#6ee7b7",   // person, 4x parent
-    B4: "#34d399",   // 3x parent
-    B5: "#10b981",   // 2x parent
-    B6: "#059669",   // parent
+    B4: "#2a2a2a",   // 3x parent
+    B5: "#2a2a2a",   // 2x parent
+    B6: "#1f1f1f",   // parent
 
     // Supporting Color A
     AA4: "#252525",  // parent containers fill (subtle lift from N7)
