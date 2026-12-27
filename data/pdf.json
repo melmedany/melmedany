@@ -1,10 +1,10 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-05T00:08:00Z"
+    "lastUpdated": "2026-12-27T00:00:00Z"
   },
   "basics": {
     "name": "Mohamed Elmedany",
-    "label": "Senior Software Engineer · Software Architect",
+    "label": "Staff-level Software Engineer · Hands-on Software Architect",
     "email": "mo.elmedany@gmail.com",
     "mobile": "+31628945264",
     "location": {
@@ -25,8 +25,18 @@
         "url": "https://github.com/melmedany"
       }
     ],
-    "summary": "Senior software engineer with 12+ years building domain-centric distributed systems. I design evolvable architectures where software boundaries match business boundaries and teams can safely evolve the system over time. I've spent enough time in broken codebases to know that clarity matters more than cleverness. I use AI-assisted development daily as part of my workflow, treating it as a runtime concern rather than a shortcut. Certified iSAQB CPSA-F. Hands-on across architecture and delivery with test-first practices as standard.",
+    "summary": "Staff-level software engineer with 12+ years of experience designing and building domain-centric distributed systems. I work across architecture and hands-on delivery, with a focus on Domain-Driven Design, evolvable software boundaries, cloud platforms, enterprise integration, and production reliability. I use AI-assisted development as part of my daily engineering workflow, combining agentic coding tools such as Claude Code with OpenAI GPT models, Kimi, and many other open-source models. Certified iSAQB CPSA-F, with test-first engineering and clear technical communication at the core of my practice.",
     "skills": {
+      "system_design": [
+        "Domain-Driven Design",
+        "Distributed Systems",
+        "Microservices",
+        "Event-Driven Architecture",
+        "Scalability",
+        "Resilience",
+        "Consistency Models",
+        "Idempotency & loop prevention"
+      ],
       "languages": [
         "Java",
         "Kotlin",
@@ -34,33 +44,6 @@
         "JavaScript",
         "TypeScript",
         "Bash"
-      ],
-      "system_design": [
-        "Distributed Systems",
-        "Scalability & High Availability",
-        "Idempotency & loop prevention",
-        "Resilience & Fault Tolerance",
-        "Consistency Models"
-      ],
-      "sre": [
-        "SLOs / SLIs",
-        "Observability",
-        "Incident Management",
-        "Automation",
-        "Distributed Tracing"
-      ],
-      "architecture": [
-        "Domain-Driven Design",
-        "Microservices",
-        "Event Driven Architecture",
-        "gRPC",
-        "Websockets",
-        "OpenAPI"
-      ],
-      "cloud": [
-        "GCP",
-        "AWS",
-        "Kubernetes"
       ],
       "frameworks": [
         "Spring Boot",
@@ -72,41 +55,46 @@
         "Axon",
         "LangChain4j"
       ],
+      "cloud": [
+        "AWS",
+        "GCP",
+        "Kubernetes",
+        "Docker",
+        "Terraform/OpenTofu"
+      ],
       "data": [
         "PostgreSQL",
         "MySQL",
         "MongoDB",
-        "Redis"
-      ],
-      "devOps": [
-        "Docker",
-        "Terraform/OpenTofu",
-        "Git",
-        "Gitlab CI/CD",
-        "Gradle",
-        "Maven",
-        "Jenkins",
-        "TeamCity"
-      ],
-      "testing": [
-        "JUnit",
-        "Mockito",
-        "JMeter",
-        "TestContainers",
-        "WireMock",
-        "Kotest"
-      ],
-      "messaging": [
+        "Redis",
         "Kafka",
         "Google Pub/Sub",
         "Amazon SQS",
         "RabbitMQ",
         "ActiveMQ"
       ],
-      "observability": [
-        "Grafana",
+      "devOps": [
+        "Git",
+        "Gitlab CI/CD",
+        "Gradle",
+        "Maven",
+        "JUnit",
+        "Mockito",
+        "JMeter",
+        "TestContainers",
+        "WireMock",
+        "Kotest",
+        "Jenkins",
+        "TeamCity"
+      ],
+      "sre": [
+        "SLOs / SLIs",
+        "Observability",
+        "OpenTelemetry",
         "Prometheus",
-        "OpenTelemetry"
+        "Grafana",
+        "Distributed Tracing",
+        "Incident Management"
       ]
     }
   },
@@ -137,14 +125,14 @@
           "position": "Enterprise Integration Engineer",
           "startDate": "2026-09",
           "endDate": null,
-          "summary": "Designed and developed a production enterprise integration platform on AWS for an ISO 13485 medical-device manufacturer, connecting PLM, ERP/MES and service systems via specification-first, tested GitOps workflows, with documentation built for continuous handover.",
+          "summary": "Designed and delivered a production enterprise integration platform on AWS for an ISO 13485 medical-device manufacturer, connecting PLM, ERP/MES, and service systems. The platform uses specification-first, tested GitOps workflows, with documentation designed to support ongoing handover.",
           "highlights": [
-            "Architected and built self-hosted n8n on AWS: ECS Fargate queue mode, Aurora PostgreSQL Serverless v2, ElastiCache Valkey, S3 binary storage, all managed by OpenTofu",
-            "Made the case for the n8n Business license, unlocking horizontally scalable queue-mode execution with S3 binary storage, environment variables, role-based access, extended workflow history, and much more values",
-            "Designed a custom GitOps pipeline: publishing in n8n opens a GitLab MR with credential placeholders, tests gate the merge, and a manual stage promotes DEV to PROD across separate AWS environments",
-            "Built CI testing in GitLab: ephemeral n8n, WireMock stubs and Postman CLI collections run on every MR and branch, with results kept as pipeline artifacts",
-            "Applied specification-first development: IaC, workflows and CI/CD specified up front so a human or AI agent can implement them, with the specs doubling as handover documentation",
-            "Integrated PLM, Jira, ERP, GitLab projects, and other service systems with idempotent, loop-safe sync workflows"
+            "Owned the technical design and implementation as a one-person engineering team, with architecture, security, and platform governance and review provided by the client's teams",
+            "Architected and built a self-hosted n8n platform with queue mode on AWS provisioned with OpenTofu",
+            "Evaluated and made the case for the n8n Business license to enable horizontally scalable queue-mode execution, S3 binary storage, environment variables, role-based access, and extended workflow history",
+            "Designed and implemented a GitOps pipeline in which publishing a workflow opens a GitLab merge request, automated tests gate the merge, and a protected manual deployment promotes changes between separate AWS environments",
+            "Built GitLab CI testing with ephemeral n8n instances, WireMock stubs, and Postman CLI collections on merge requests and branches, retaining results as pipeline artifacts",
+            "Used specification-first development for infrastructure, idempotent & loop-safe synchronization workflows, the specifications also serve as implementation guidance and handover documentation"
           ],
           "technologies": [
             "Solution Architecture",
@@ -170,13 +158,13 @@
           "position": "Senior Software Engineer",
           "startDate": "2024-08",
           "endDate": "2026-06",
-          "summary": "Designed and implemented observability architecture using OpenTelemetry, making production behavior visible through business-relevant metrics and KPIs. Led domain model redesign efforts, removing years of technical debt and aligning code with how the business actually works. Brought test-first practices and a habit of quietly raising the bar across the team. Introduced AI-assisted development into the workflow while safeguarding sensitive data and customer information. Work in a DevOps manner, taking ownership of deployments, monitoring, and production stability.",
+          "summary": "Co-led domain model redesign to align the codebase with business concepts, extracting core logic into bounded contexts and enforcing hexagonal architecture boundaries. Designed and implemented application-level observability using OpenTelemetry and business-relevant metrics, dashboards, and alerting. Promoted test-first practices, contributed to engineering standards, and took DevOps ownership of deployments, monitoring, and production stability. Applied AI-assisted development within the organisation's data-governance requirements.",
           "highlights": [
-            "AI-assisted coding: Accelerated development while maintaining strict data governance for sensitive data",
-            "Observability stack: Designed application-level monitoring with Prometheus and GCP Alert Policies, establishing SLO-based alerting across microservices",
-            "Domain modernization: Led DDD-based model redesign, extracting core logic and establishing bounded contexts from a scattered monorepo while enforcing hexagonal architecture boundaries",
-            "Technical culture: Initiated quality meetup that became the birthplace for cross-team architectural standards adopted platform-wide",
-            "Platform operations: Collaborated with DevOps on GitLab migration, establishing clean repository structure and CI/CD pipelines for multiple services"
+            "Applied AI-assisted development in day-to-day engineering while respecting organisational data-governance requirements",
+            "Designed application-level observability with business-relevant metrics and KPIs, Prometheus dashboards, GCP Alert Policies, and critical alerts routed to MS Teams",
+            "Co-led a DDD-based redesign of a scattered monorepo, identifying bounded contexts, extracting core domain logic, and enforcing hexagonal architecture boundaries",
+            "Initiated a quality meetup that became the starting point for cross-team architectural standards adopted platform-wide",
+            "Collaborated with DevOps on the GitLab migration, establishing repository structures and CI/CD pipelines for multiple services"
           ],
           "technologies": [
             "Kotlin",
@@ -197,14 +185,14 @@
       "position": "Senior Software Developer",
       "startDate": "2018-11",
       "endDate": "2024-03",
-      "summary": "Deep experience building and maintaining high-availability systems at scale. Worked with event-driven architectures using Google Pub/Sub, containerized workloads on Kubernetes, and CI/CD pipelines through GitLab. Hands-on across backend and supporting interfaces in Kotlin and Java. As part of the Architecture Circle I reviewed service designs across domains and guided teams toward consistent patterns. I shaped onboarding process and set the engineering bar for the team.",
+      "summary": "Built and maintained high-availability systems at scale using Java, Kotlin, Google Pub/Sub, Kubernetes, and GitLab CI/CD. Worked with the engineering team on the design and implementation of an event-driven chat architecture, and contributed to cross-domain service design through the Architecture Circle. Also guided engineers through onboarding and helped establish team engineering standards.",
       "highlights": [
-        "Designed and implemented event-driven architecture using Google Pub/Sub, handling concurrent user chats with low latency at scale",
-        "Migrated legacy monolithic systems to modern, scalable architectures capable of handling peak traffic during sales events without degradation",
-        "Led technical team, establishing code review standards and test-first practices that improved production stability",
-        "Guided engineers through onboarding, reducing time-to-productivity and improving knowledge transfer",
-        "Facilitated cross-domain planning sessions aligning technical roadmaps with bounded context boundaries",
-        "Reviewed service designs across multiple domains as Architecture Circle member, guiding teams toward consistent patterns and reducing cross-team integration failures"
+        "Co-designed and implemented a chat architecture with the engineering team, using a routing and enriching gateway and an adapter that decoupled the platform from its third-party chat provider, with fallback to human customer service",
+        "Worked on modernising legacy monolithic systems into scalable architectures designed to handle peak sales traffic",
+        "Helped establish code-review standards and test-first practices to improve engineering quality and production stability",
+        "Guided engineers through onboarding, supporting knowledge transfer and time-to-productivity",
+        "Facilitated cross-domain planning to align technical roadmaps with bounded-context boundaries",
+        "Reviewed service designs across multiple domains as an Architecture Circle member, promoting consistent patterns and reducing cross-team integration failures"
       ],
       "technologies": [
         "Java",
@@ -215,7 +203,7 @@
         "Google BigQuery",
         "Google Pub/Sub",
         "Docker",
-        "Gitlab CI/CD",
+        "GitLab CI/CD",
         "PostgreSQL",
         "Terraform"
       ]
@@ -274,7 +262,7 @@
         "JUnit",
         "PostgreSQL",
         "Angular",
-        "Gitlab CI/CD"
+        "GitLab CI/CD"
       ]
     }
   ],

@@ -23,23 +23,6 @@ module.exports = function(eleventyConfig) {
   });
   eleventyConfig.ignores.add("src/og-card.njk");
 
-  eleventyConfig.addFilter("categoryLabel", function(key) {
-    const labels = {
-      languages:    'Languages',
-      system_design:'System Design',
-      sre:          'SRE & Reliability',
-      architecture: 'Architecture',
-      cloud:        'Cloud',
-      frameworks:   'Frameworks',
-      data:         'Databases',
-      devOps:       'DevOps',
-      testing:      'Testing',
-      messaging:    'Messaging',
-      observability:'Observability',
-    };
-    return labels[key] || key;
-  });
-
  const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
  eleventyConfig.addFilter("fmtDate", function(iso) {
     if (!iso) return '';

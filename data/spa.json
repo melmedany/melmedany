@@ -1,16 +1,16 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-05T00:08:00Z",
+    "lastUpdated": "2026-12-27T00:00:00Z",
     "url": "https://mohamedelmedany.dev/"
   },
   "basics": {
     "name": "Mohamed Elmedany",
-    "label": "Senior Software Engineer & Architect",
+    "label": "Staff-level Software Engineer & Architect",
     "narrative": "My work sits at the intersection of architecture and hands-on engineering. I care about domain boundaries, observable systems, and code that teams can safely evolve over time. I enjoy turning complexity into systems that are practical to build and resilient to change.",
     "philosophyNarrative": [
       "Good software is mostly about clarity. Clear boundaries, clear intent, clear ownership. I've spent enough time in broken codebases to know the opposite is expensive. When the code doesn't reflect how the business actually works, you patch the gap forever. <span class=\"skill-mention\">Domain-Driven Design</span> isn't methodology theatre to me. It's the most honest answer I've found to the problem of keeping systems understandable as they grow.",
       "That's not a new idea. But it matters more than most people think, and I've built my approach to architecture around it. <span class=\"skill-mention\">CPSA-F</span> certification confirmed what I already knew from practice, but it also sharpened how I think and talk about it. System boundaries need to match business boundaries. Services need names that the business understands. Code needs to say what it does without requiring a wiki.",
-      "I use AI-assisted development daily. I've introduced tools like <span class=\"skill-mention\">Junie</span> and <span class=\"skill-mention\">GitHub Copilot</span> into teams as part of their everyday workflow, working within whatever organisational rules applied around data handling and tooling governance. In practice that meant <span class=\"skill-mention\">Spring Boot</span> and <span class=\"skill-mention\">Kotlin</span> codebases, using Junie for code generation and review cycles, and <span class=\"skill-mention\">Claude Code</span> for heavier refactoring and exploratory work.",
+      "AI-assisted development is part of my daily engineering workflow, using tools such as <span class=\"skill-mention\">Claude Code</span>, <span class=\"skill-mention\">OpenAI GPT</span> models, <span class=\"skill-mention\">Kimi</span>, and many other open-source models. I apply them across code generation, refactoring, code review, debugging, and technical exploration, choose the right tool for the task while keeping engineering judgment, code quality, and maintainability firmly in the loop.",
       "Twelve years in and I still find the hard problems interesting. Moving between <span class=\"skill-mention\">Java</span> and <span class=\"skill-mention\">Kotlin</span>. Monoliths to bounded contexts. Build systems that teams can safely evolve. Make the implicit explicit. Raise the bar quietly."
     ],
     "profileHeading": "Engineering Philosophy",
@@ -29,7 +29,7 @@
     "heroHeading": "I build distributed systems <em>that are meant to last.</em>",
     "contactTitle": "Let's build something that lasts.",
     "contactDesc": "If you want to think out loud about distributed systems, domain design, or how AI fits into a real engineering workflow, I am genuinely here for that. I have opinions about bounded contexts, strong feelings about observability, and a possibly unhealthy interest in why monoliths keep winning. If you have an interesting problem or just want to compare notes, reach out.",
-    "resumeFile": "/assets/Mohamed_Elmedany_Senior_Software_Engineer.pdf",
+    "resumeFile": "/assets/Mohamed_Elmedany_Staff_level_Software_Engineer.pdf",
     "philosophyHeading": "Pragmatic by nature. Quietly raising the bar.",
     "storyNarrative": [
       "I got into software engineering because I love building things. The same instinct that made me take apart toys as a kid eventually led to Computer Science and then to a career where I get to design systems from scratch, make hard decisions, and watch them hold up under real load.",

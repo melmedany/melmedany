@@ -38,10 +38,13 @@ function buildATSHtml(data) {
     ].filter(Boolean).join(' · ');
 
     const skillLabels = {
-        languages: 'Languages', system_design: 'System Design', sre: 'SRE & Reliability',
-        architecture: 'Architecture', cloud: 'Cloud', frameworks: 'Frameworks',
-        data: 'Databases', devOps: 'DevOps', testing: 'Testing',
-        messaging: 'Messaging', observability: 'Observability',
+        system_design: 'Architecture & Design',
+        languages: 'Languages',
+        frameworks: 'Frameworks & Libraries',
+        cloud: 'Cloud & Infrastructure',
+        data: 'Data & Messaging',
+        devOps: 'DevOps & Testing',
+        sre: 'Reliability & Observability',
     };
 
     const skillsHtml = Object.entries(b.skills || {}).map(([k, v]) => {
@@ -210,7 +213,7 @@ function buildATSHtml(data) {
 
     await page.setContent(html, {waitUntil: 'networkidle0'});
 
-    const pdfPath = path.join(__dirname, '../build/assets/Mohamed_Elmedany_Senior_Software_Engineer.pdf');
+    const pdfPath = path.join(__dirname, '../build/assets/Mohamed_Elmedany_Staff_level_Software_Engineer.pdf');
     fs.mkdirSync(path.dirname(pdfPath), {recursive: true});
 
     await page.pdf({
