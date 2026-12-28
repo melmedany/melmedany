@@ -121,8 +121,9 @@
           "position": "Enterprise Integration Engineer",
           "startDate": "2026-09",
           "endDate": null,
-          "summary": "Building an internal enterprise integration platform on AWS for an ISO 13485 medical-device manufacturer, connecting PLM, ERP/MES, and service systems.",
+          "summary": "Building an internal enterprise integration platform on AWS for an ISO 13485 medical-device manufacturer, connecting PLM, ERP, and service systems.",
           "highlights": [
+            "Delivered the platform to production, with further workflows in development",
             "Owned the technical design and implementation as a one-person engineering team, aligning internal teams on architecture, security, and platform governance",
             "Architected and built a self-hosted n8n platform with queue mode on AWS provisioned with OpenTofu",
             "Designed and implemented a GitOps pipeline in which publishing a workflow opens a GitLab merge request, automated tests gate the merge, and a protected manual deployment promotes changes between separate AWS environments",
