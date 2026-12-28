@@ -1,20 +1,20 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-27T00:00:00Z",
+    "lastUpdated": "2026-12-28T00:00:00Z",
     "url": "https://mohamedelmedany.dev/"
   },
   "basics": {
     "name": "Mohamed Elmedany",
-    "label": "Staff-level Software Engineer & Architect",
+    "label": "Staff-level Software Engineer & Hands-on Software Architect",
     "narrative": "My work sits at the intersection of architecture and hands-on engineering. I care about domain boundaries, observable systems, and code that teams can safely evolve over time. I enjoy turning complexity into systems that are practical to build and resilient to change.",
     "philosophyNarrative": [
       "Good software is mostly about clarity. Clear boundaries, clear intent, clear ownership. I've spent enough time in broken codebases to know the opposite is expensive. When the code doesn't reflect how the business actually works, you patch the gap forever. <span class=\"skill-mention\">Domain-Driven Design</span> isn't methodology theatre to me. It's the most honest answer I've found to the problem of keeping systems understandable as they grow.",
       "That's not a new idea. But it matters more than most people think, and I've built my approach to architecture around it. <span class=\"skill-mention\">CPSA-F</span> certification confirmed what I already knew from practice, but it also sharpened how I think and talk about it. System boundaries need to match business boundaries. Services need names that the business understands. Code needs to say what it does without requiring a wiki.",
-      "AI-assisted development is part of my daily engineering workflow, using tools such as <span class=\"skill-mention\">Claude Code</span>, <span class=\"skill-mention\">OpenAI GPT</span> models, <span class=\"skill-mention\">Kimi</span>, and many other open-source models. I apply them across code generation, refactoring, code review, debugging, and technical exploration, choose the right tool for the task while keeping engineering judgment, code quality, and maintainability firmly in the loop.",
+      "AI-assisted development is part of my daily engineering workflow, using agentic tools such as <span class=\"skill-mention\">Claude Code</span>. I apply it to code generation, refactoring, code review, debugging, and technical exploration, choosing the right tool for the task while keeping engineering judgment, code quality, and maintainability firmly in the loop.",
       "Twelve years in and I still find the hard problems interesting. Moving between <span class=\"skill-mention\">Java</span> and <span class=\"skill-mention\">Kotlin</span>. Monoliths to bounded contexts. Build systems that teams can safely evolve. Make the implicit explicit. Raise the bar quietly."
     ],
     "profileHeading": "Engineering Philosophy",
-    "skillsNarrative": "Java and Kotlin are my native languages. I have built production systems in both for over a decade, mostly on Spring Boot, with domain boundaries as the primary design constraint. I run systems on GCP or AWS under Kubernetes, instrument them with OpenTelemetry, and connect services with the tools that fit the problem. Lately I have been integrating AI tooling into backend workflows using Spring AI and other frameworks, treating AI as a runtime concern rather than a feature layer.",
+    "skillsNarrative": "Java and Kotlin are my native languages. I have been building production systems on the JVM for over a decade, mostly on Spring Boot, with domain boundaries as the primary design constraint. I run systems on GCP or AWS under Kubernetes, instrument them with OpenTelemetry, and connect services with the tools that fit the problem. Lately I have been integrating AI tooling into backend workflows using Spring AI and other frameworks, treating AI as a runtime concern rather than a feature layer.",
     "email": "mo.elmedany@gmail.com",
     "profiles": [
       {
@@ -33,7 +33,7 @@
     "philosophyHeading": "Pragmatic by nature. Quietly raising the bar.",
     "storyNarrative": [
       "I got into software engineering because I love building things. The same instinct that made me take apart toys as a kid eventually led to Computer Science and then to a career where I get to design systems from scratch, make hard decisions, and watch them hold up under real load.",
-      "<span class=\"skill-mention\">Java</span> was my first professional language. I started using it during my early college years, it shaped how I think about type safety, verbosity as clarity, and the JVM as a long-term investment. Over time <span class=\"skill-mention\">Kotlin</span> became my second language, not because Java isn't good, but because Kotlin removes friction without hiding the model. I've been building production systems in both for over a decade and they still interest me.",
+      "<span class=\"skill-mention\">Java</span> was my first professional language. I started using it during my early college years, it shaped how I think about type safety, verbosity as clarity, and the JVM as a long-term investment. Over time <span class=\"skill-mention\">Kotlin</span> became my second language, not because Java isn't good, but because Kotlin removes friction without hiding the model. I've been building production systems on the JVM for over a decade and both languages still interest me.",
       "Starting my career at a startup exposed me to the full cycle. Requirements to customer training. That foundation shaped how I think about ownership and delivery. From there I moved through individual contributor work to focusing on technical impact, from single-team work to cross-domain architecture, from building features to building the conditions that let teams build well.",
       "Egypt to the Netherlands in 2018 was a turning point. Work scaled differently at Bol.. High-availability systems and event-driven architecture at scale is a different discipline. The consulting model sharpened how I onboard fast, earn trust in unfamiliar codebases, and build connections with teams quickly.",
       "Language-wise, I'm a native Arabic speaker, fluent in English (my working language for the past decade), and I've been learning Dutch since moving to the Netherlands. Most of my writing and thinking happens in English. I write about engineering because writing clarifies thinking.",
@@ -45,19 +45,19 @@
         "subtitle": "Enterprise Integration Platform",
         "company": "Vitestro",
         "impact": [
-          "Production enterprise integration platform live, provisioned entirely as code",
+          "Platform live in production with active workflows and more in development, provisioned entirely as code",
           "Designed to host further integrations without new infrastructure",
           "Specifications double as handover documentation for the team continuing the work"
         ],
         "problem": [
-          "Vitestro runs on SaaS systems, each the system of record for its own domain: PLM, ERP/MES, service management and issue tracking. Keeping them consistent meant manual re-entry, which is slow and error-prone in an ISO 13485 environment.",
+          "Vitestro runs on SaaS systems, with each serving as the system of record for its own domain: PLM, ERP, service management and issue tracking. Keeping them consistent meant manual re-entry, which is slow and error-prone in an ISO 13485 environment.",
           "Point-to-point scripts would have solved one flow at a time and left nothing reusable, with no common place for error handling, credentials or traceability."
         ],
         "approach": [
-          "As a one-person team I designed a self-hosted <span class=\"skill-mention\">n8n</span> platform on <span class=\"skill-mention\">AWS</span> in queue mode, provisioned with <span class=\"skill-mention\">OpenTofu</span> and reviewed with the platform team that owns the AWS accounts. I made the case for the Business license that scaling needs.",
+          "As a one-person team I designed a self-hosted <span class=\"skill-mention\">n8n</span> platform on <span class=\"skill-mention\">AWS</span> in queue mode, provisioned with <span class=\"skill-mention\">OpenTofu</span> aligning the client's teams on architecture, security and platform governance.",
           "n8n acts as the middleware: systems talk to the platform, not to each other, so each new flow reuses the same infrastructure, patterns and controls. The platform was specified up front, so the specifications double as documentation for the team that continues after me."
         ],
-        "diagram": "direction: right\n\nplm: PLM\nerp: ERP / MES\nfsm: FSM\nanomaly: Anomaly tracker\nfuture: Further systems {style.stroke-dash: 4}\n\nplatform: Enterprise integration platform {\n  flows: Workflows {\n    mapping: Data mapping\n    idem: Idempotency\n    loop: Loop prevention\n  }\n  runtime: Queue-mode runtime {\n    main: Main\n    workers: Workers\n    main -> workers: queue\n  }\n  state: Managed state {\n    db: Aurora PostgreSQL {shape: cylinder}\n    cache: Valkey {shape: cylinder}\n    files: S3 binary data {shape: cylinder}\n  }\n  flows -> runtime: executed by\n  runtime -> state\n}\n\nplm <-> platform: REST\nerp <-> platform: REST\nfsm <-> platform: REST\nanomaly <-> platform: REST\nfuture <-> platform: {style.stroke-dash: 4}",
+        "diagram": "direction: right\n\nsystema: System A\nsystemb: System B\nsystemc: System C\nsystemd: System D\nfuture: Further systems {style.stroke-dash: 4}\n\nplatform: Enterprise integration platform {\n  flows: Workflows {\n    mapping: Data mapping\n    idem: Idempotency\n    loop: Loop prevention\n  }\n  runtime: Queue-mode runtime {\n    main: Main\n    workers: Workers\n    main -> workers: queue\n  }\n  state: Managed state {\n    db: Aurora PostgreSQL {shape: cylinder}\n    cache: Valkey {shape: cylinder}\n    files: S3 binary data {shape: cylinder}\n  }\n  flows -> runtime: executed by\n  runtime -> state\n}\n\nsystema <-> platform: REST\nsystemb <-> platform: REST\nsystemc <-> platform: REST\nsystemd <-> platform: REST\nfuture <-> platform: {style.stroke-dash: 4}",
         "technologies": [
           "n8n",
           "AWS",
@@ -100,8 +100,9 @@
         "company": "Kuehne+Nagel",
         "impact": [
           "Application-level metrics and KPIs now tracked across all services",
-          "Production investigations start from evidence instead of assumptions",
-          "Alerts integrated to MS Teams for real-time incident awareness"
+          "Incidents are detected early by the team itself, and production investigations start from evidence",
+          "Alerts integrated to MS Teams for real-time incident awareness",
+          "Error rates fell and trust in the software grew"
         ],
         "problem": [
           "<span class=\"skill-mention\">OpenTelemetry</span> Collector, <span class=\"skill-mention\">Prometheus</span>, and <span class=\"skill-mention\">Jaeger</span> already existed in the infrastructure. But application-level monitoring was missing. The team had infrastructure visibility but no sense of what the system was actually doing at the business logic level.",
@@ -129,7 +130,7 @@
         "impact": [
           "Domain logic extracted and modeled to match current business processes",
           "Boundaries now enforced through hexagonal architecture",
-          "Engineers can evolve domain without fear of hidden coupling"
+          "Faster development, releases and onboarding of new aggregates"
         ],
         "problem": [
           "The codebase was a scattered monorepo with multi-module services. Domain logic was spread across modules. No clear boundaries between core domain and supporting concerns. When the business changed how they worked, engineers didn't know which modules to change.",
@@ -162,7 +163,7 @@
           "We needed to migrate to a proven solution without losing chat history or breaking customer experience."
         ],
         "approach": [
-          "We split the work into content and engineering. The content team migrated all chat flows to a 3rd party provider. On the engineering side, I worked with the team to design a new architecture. A <span class=\"skill-mention\">routing and enriching gateway</span> connects the UI to an adapter service. The adapter abstracts away the 3rd party provider details. If we ever switch providers, only the adapter changes. A fallback channel routes conversations to human customer service when the provider is unavailable.",
+          "We split the work into content and engineering. The content team migrated all chat flows to a 3rd party provider. On the engineering side, I co-designed with the team a new architecture. A <span class=\"skill-mention\">routing and enriching gateway</span> connects the UI to an adapter service. The adapter abstracts away the 3rd party provider details. If we ever switch providers, only the adapter changes. A fallback channel routes conversations to human customer service when the provider is unavailable.",
           "The pattern was explicit. UI doesn't know about the 3rd party. 3rd party doesn't know about our domain. The gateway and adapter manage the translation."
         ],
         "diagram": "direction: right\n\n\"Chat UI\": {shape: rectangle}\n\"Routing & Enriching Gateway\": {shape: rectangle}\n\"Adapter Service\": {shape: rectangle}\n\"3rd Party Provider\": {shape: rectangle}\n\"Human Customer Service\": {shape: rectangle}\n\n\"Chat UI\" -> \"Routing & Enriching Gateway\": {label: HTTP}\n\"Routing & Enriching Gateway\" -> \"Adapter Service\"\n\"Adapter Service\" -> \"3rd Party Provider\": {label: \"API calls\"}\n\"Routing & Enriching Gateway\" -> \"Human Customer Service\": {label: \"fallback: on 3rd party unavailability\"}\n\"3rd Party Provider\" -> \"Adapter Service\": {label: responses}\n\"Adapter Service\" -> \"Routing & Enriching Gateway\": {label: \"enriched responses\"}\n\"Routing & Enriching Gateway\" -> \"Chat UI\": {label: messages}\n",
@@ -185,7 +186,7 @@
       "endDate": null,
       "narrative": "At iO Digital I work as a consultant engineer across client projects while also serving as JVM Chapter Lead, a role built to connect engineers across projects, drive technical alignment, and raise the collective bar. I authored articles on the iO tech hub and helped define what good engineering looked like inside the company. The consulting model sharpened my ability to onboard fast, earn trust quickly, and deliver in unfamiliar <span class=\"skill-mention\">Kotlin</span> and <span class=\"skill-mention\">Java</span> codebases.",
       "highlights": [
-        "Led the JVM Chapter, connecting engineers across projects for knowledge sharing and technical alignment",
+        "Led a 13-person JVM Chapter across 3 teams, driving knowledge sharing and technical alignment",
         "Delivered client projects as a consultant, including work at Kuehne+Nagel",
         "Authored technical articles published on the iO Digital tech hub",
         "Contributed to raising engineering standards across the JVM community within iO"
@@ -197,11 +198,12 @@
           "position": "Enterprise Integration Engineer",
           "startDate": "2026-09",
           "endDate": null,
-          "narrative": "At Vitestro I designed and delivered a production enterprise integration platform on <span class=\"skill-mention\">n8n</span> and <span class=\"skill-mention\">AWS</span>, fully provisioned with <span class=\"skill-mention\">OpenTofu</span>, connecting PLM, ERP/MES and service systems in an ISO 13485 environment. I built a <span class=\"skill-mention\">GitOps</span> pipeline in <span class=\"skill-mention\">GitLab CI/CD</span> where automated tests gate every workflow change before it reaches production. I work <span class=\"skill-mention\">specification-first</span>, so the specifications double as handover documentation for the team continuing after me.",
+          "narrative": "At Vitestro I am building an internal enterprise integration platform on <span class=\"skill-mention\">n8n</span> and <span class=\"skill-mention\">AWS</span>, fully provisioned with <span class=\"skill-mention\">OpenTofu</span>, connecting PLM, ERP and service systems in an ISO 13485 environment. The platform is live in production. I built a <span class=\"skill-mention\">GitOps</span> pipeline in <span class=\"skill-mention\">GitLab CI/CD</span> where automated tests gate every workflow change before it reaches production. I work <span class=\"skill-mention\">specification-first</span>, so the specifications double as handover documentation for the team continuing after me.",
           "highlights": [
-            "Chose and built self-hosted n8n on AWS, and won approval for the Business license to scale it",
+            "Own design and implementation as a one-person team, aligning multiple internal teams on architecture, security and governance",
+            "Chose and built self-hosted n8n in queue mode on AWS, provisioned with OpenTofu",
             "Designed GitOps promotion where tests gate every merge and DEV to PROD release is a controlled step",
-            "Integrated PLM, Jira, ERP/MES, GitLap projects, and other service systems with idempotent, loop-safe sync workflows",
+            "Building idempotent, loop-safe sync workflows between business systems: two live, a third in development",
             "Specified IaC, workflows and CI/CD up front, so specs serve as implementation guide and handover docs"
           ]
         },
@@ -210,12 +212,13 @@
           "position": "Senior Software Engineer",
           "startDate": "2024-08",
           "endDate": "2026-06",
-          "narrative": "At Kuehne+Nagel I designed and implemented <span class=\"skill-mention\">observability</span> architecture using <span class=\"skill-mention\">OpenTelemetry</span>, establishing metrics, alerting, and dashboards with <span class=\"skill-mention\">Grafana</span> and <span class=\"skill-mention\">Prometheus</span> that improved production resilience. I also led domain model redesign efforts, removing technical debt and aligning code with current business rules. I worked in a DevOps manner, taking ownership of deployments, monitoring, and production stability and I bring test-first practices and a habit of raising engineering quality across the team.",
+          "narrative": "At Kuehne+Nagel I designed and implemented <span class=\"skill-mention\">observability</span> architecture using <span class=\"skill-mention\">OpenTelemetry</span>, establishing metrics, alerting, and dashboards with <span class=\"skill-mention\">Prometheus</span> and <span class=\"skill-mention\">GCP</span>, so the team detects incidents early instead of hearing about them from other teams. I also co-led the domain model redesign, removing technical debt and aligning code with current business rules. I worked in a DevOps manner, taking ownership of deployments, monitoring, and production stability and I bring test-first practices and a habit of raising engineering quality across the team.",
           "highlights": [
-            "Introduced AI-assisted coding, accelerating development work while safeguarding sensitive and customer data",
-            "Initiated technical quality meetup where it was the birthplace for multiple decision and architectural improvements",
-            "Introduced and implemented application monitoring, alerting and dashboard setup",
-            "Collaborated closely with DevOps engineer during GitLab migration, ensuring smooth transition and establishing clean separate repositories and pipelines"
+            "Initiated a quality meetup that became the starting point for cross-team architectural standards adopted platform-wide",
+            "Introduced application monitoring, alerting and dashboards. Error rates fell and trust in the software grew",
+            "Co-led a DDD redesign that made development, releases and onboarding of new aggregates faster",
+            "Collaborated closely with DevOps engineer during GitLab migration, establishing clean, separate repositories and pipelines",
+            "Applied AI-assisted development while safeguarding sensitive and customer data"
           ]
         }
       ]
@@ -225,12 +228,13 @@
       "position": "Senior Software Developer",
       "startDate": "2018-11",
       "endDate": "2024-03",
-      "narrative": "My time at Bol. gave me deep familiarity with high-availability systems operating at scale. Event-driven architectures using <span class=\"skill-mention\">Google Pub/Sub</span>. Containerized workloads on <span class=\"skill-mention\">Kubernetes</span>. CI/CD pipelines through <span class=\"skill-mention\">GitLab</span>. I was hands-on across backend and supporting interfaces in <span class=\"skill-mention\">Kotlin</span> and <span class=\"skill-mention\">Java</span>. As part of the Architecture Circle I reviewed service designs across domains and guided teams toward consistent patterns. I shaped the onboarding process and set the engineering bar for the team.",
+      "narrative": "My time at Bol. gave me deep familiarity with high-availability systems operating at scale. Event-driven architectures using <span class=\"skill-mention\">Google Pub/Sub</span>. Containerized workloads on <span class=\"skill-mention\">Kubernetes</span>. CI/CD pipelines through <span class=\"skill-mention\">GitLab</span>. I was hands-on across backend and supporting interfaces in <span class=\"skill-mention\">Kotlin</span> and <span class=\"skill-mention\">Java</span>. As part of the Architecture Circle I reviewed service designs across domains and guided teams toward consistent patterns. I guided engineers through onboarding and helped establish team engineering standards.",
       "highlights": [
-        "Architecture design and implementation using Kotlin/Java",
+        "Maintained services handling ~180 req/s (~300 at peak), with autoscaling absorbing 30% yearly growth with no code changes",
+        "Co-designed and implemented architecture in Kotlin and Java",
         "Backend development with frontend work including configuration interfaces and service management pages",
-        "Migrating legacy systems to modern, scalable architectures",
-        "Leading the technical team and fostering good engineering practices"
+        "Modernised legacy systems into scalable architectures",
+        "Guided engineers and fostered good engineering practices"
       ]
     },
     {
