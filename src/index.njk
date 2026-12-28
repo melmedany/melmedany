@@ -6,7 +6,7 @@
   <meta name="title" content="{{ spa.basics.name }}"/>
   <meta name="description" content="{{ spa.basics.narrative | truncate(75, true, '') | trim }}">
   <meta property="og:type" content="profile">
-  <meta property="og:url" content="{{ spa.basics.name }}"/>
+  <meta property="og:url" content="{{ spa.meta.url | safe }}"/>
   <meta property="og:title" content="{{ spa.basics.name }}">
   <meta property="og:description" content="{{ spa.basics.narrative | truncate(75, true, '') | trim }}">
   <meta property="og:image" content="/assets/img/og-card.png"/>
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="{{ spa.basics.name }}"/>
   <meta property="og:locale" content="en_US"/>
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:url" content="{{ spa.basics.name }}"/>
+  <meta name="twitter:url" content="{{ spa.meta.url | safe }}"/>
   <meta name="twitter:title" content="{{ spa.basics.name }}"/>
   <meta name="twitter:description" content="{{ spa.basics.narrative | truncate(75, true, '') | trim }}"/>
   <title>{{ spa.basics.name | safe }} - {{ spa.basics.label | safe }}</title>

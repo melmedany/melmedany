@@ -6,6 +6,10 @@ const data = JSON.parse(
     fs.readFileSync(path.join(__dirname, '../data/pdf.json'), 'utf-8')
 );
 
+const heroImageBase64 = fs.readFileSync(
+    path.join(__dirname, '../assets/img/hero.png'), 'base64'
+);
+
 function fmtDate(iso) {
     if (!iso) return '';
     const [y, m] = iso.split('-');
@@ -27,6 +31,7 @@ function buildATSHtml(data) {
     const portfolio = (b.profiles || []).find(p => p.network?.toLowerCase() === 'portfolio')?.url || '';
     const github = (b.profiles || []).find(p => p.network?.toLowerCase() === 'github')?.url || '';
     const linkedin = (b.profiles || []).find(p => p.network?.toLowerCase() === 'linkedin')?.url || '';
+    const heroBase64 = `data:image/png;base64,${heroImageBase64}`;
 
     const contact = [
         b.email,
@@ -123,9 +128,10 @@ function buildATSHtml(data) {
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: Arial, sans-serif; font-size: 13.5px; line-height: 1.55; color: #1a1a2e; background: #fff;  padding: 24px; }
   #ats-resume { max-width: 760px; margin: 0 auto; padding: 8px 0; }
-  .ats-header { border-bottom: 2px solid #059669; margin-bottom: 16px; padding-bottom: 10px; }
-  .ats-name { font-size: 26px; font-weight: 800; margin-bottom: 3px; color: #1a1a2e; }
-  .ats-role { font-size: 14.5px; color: #4a5568; margin-bottom: 4px; }
+  .ats-header { border-bottom: 2px solid #059669; margin-bottom: 16px; padding-bottom: 10px; display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; align-items: center; }
+  .ats-header-hero img { width: 158px; height: auto; border-radius: 50%; position: relative; object-fit: cover; float: inline-end; }
+  .ats-name { font-size: 26px; font-weight: 800; margin-bottom: 3px; color: #1a1a2e; line-height: 1.2; }
+  .ats-role { font-size: 14.5px; color: #4a5568; margin-bottom: 1rem; }
   .ats-contact { font-size: 12px; color: #718096; }
   .ats-section { margin-bottom: 18px; }
   .ats-section-title { font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #059669; border-bottom: 1px solid #cbd5e0; padding-bottom: 3px; margin-bottom: 10px; }
@@ -135,9 +141,9 @@ function buildATSHtml(data) {
   .ats-p { color: #4a5568; margin-bottom: 5px; }
   .ats-tech { font-size: 12px; color: #4a5568; margin-top: 4px; }
   .ats-tech strong { color: #1a1a2e; }
-  .ats-sub-jobs-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #718096; margin-top: 8px; }
+  .ats-sub-jobs-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #059669; margin-top: 8px; }
   .ats-sub-jobs { margin: 4px 0 4px 14px; padding-left: 12px; border-left: 2px solid #e2e8f0; }
-  .ats-sub-job { margin-top: 8px; page-break-inside: avoid; }
+  .ats-sub-job { margin-top: 8px; }
   .ats-sub-job .ats-job-header strong { font-size: 12.5px; }
   .ats-bullets { padding-left: 18px; margin: 4px 0; }
   .ats-bullets li { list-style: disc; margin-bottom: 3px; color: #4a5568; }
@@ -151,9 +157,14 @@ function buildATSHtml(data) {
 <body>
 <div id="ats-resume">
   <header class="ats-header">
-    <h1 class="ats-name">${b.name}</h1>
-    <p class="ats-role">${b.label}</p>
-    <p class="ats-contact">${contact}</p>
+    <div class="ats-header-info">
+        <h1 class="ats-name">${b.name}</h1>
+        <p class="ats-role">${b.label}</p>
+        <p class="ats-contact">${contact}</p>
+    </div>
+    <div class="ats-header-hero">
+        <img src="${heroBase64}" alt="Portrait of Mohamed Elmedany">
+    </div>
   </header>
 
   ${b.summary ? `
@@ -215,6 +226,7 @@ function buildATSHtml(data) {
 
     const pdfPath = path.join(__dirname, '../build/assets/Mohamed_Elmedany_Staff_level_Software_Engineer.pdf');
     fs.mkdirSync(path.dirname(pdfPath), {recursive: true});
+    fs.writeFileSync('debug.html', html);
 
     await page.pdf({
         path: pdfPath,

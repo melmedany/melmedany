@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-27T00:00:00Z"
+    "lastUpdated": "2026-12-28T00:00:00Z"
   },
   "basics": {
     "name": "Mohamed Elmedany",
@@ -25,7 +25,7 @@
         "url": "https://github.com/melmedany"
       }
     ],
-    "summary": "Staff-level software engineer with 12+ years of experience designing and building domain-centric distributed systems. I work across architecture and hands-on delivery, with a focus on Domain-Driven Design, evolvable software boundaries, cloud platforms, enterprise integration, and production reliability. I use AI-assisted development as part of my daily engineering workflow, combining agentic coding tools such as Claude Code with OpenAI GPT models, Kimi, and many other open-source models. Certified iSAQB CPSA-F, with test-first engineering and clear technical communication at the core of my practice.",
+    "summary": "Staff-level software engineer with 12+ years of experience designing and building domain-centric distributed systems. My focus is Domain-Driven Design, evolvable software boundaries, cloud platforms, enterprise integration, and production reliability. iSAQB CPSA-F certified, with test-first engineering, clear technical communication, and daily AI-assisted development (mostly Claude Code) at the core of my practice.",
     "skills": {
       "system_design": [
         "Domain-Driven Design",
@@ -70,11 +70,9 @@
         "Kafka",
         "Google Pub/Sub",
         "Amazon SQS",
-        "RabbitMQ",
-        "ActiveMQ"
+        "RabbitMQ"
       ],
       "devOps": [
-        "Git",
         "Gitlab CI/CD",
         "Gradle",
         "Maven",
@@ -84,8 +82,7 @@
         "TestContainers",
         "WireMock",
         "Kotest",
-        "Jenkins",
-        "TeamCity"
+        "Jenkins"
       ],
       "sre": [
         "SLOs / SLIs",
@@ -104,10 +101,9 @@
       "position": "Senior Software Engineer / JVM Chapter Lead",
       "startDate": "2024-08",
       "endDate": null,
-      "summary": "Working as a consultant engineer across client projects while leading the JVM Chapter, a role built to connect engineers across projects, drive technical alignment, and raise the collective bar. I authored technical articles on the iO tech hub and helped define what good engineering looks like inside the company. The consulting model sharpened my ability to onboard fast, earn trust quickly, and deliver in unfamiliar Kotlin and Java codebases.",
+      "summary": "Consultant engineer on client projects and lead of the JVM Chapter, focused on knowledge sharing and technical alignment.",
       "highlights": [
-        "Led the JVM Chapter, connecting engineers across campuses and projects around shared Kotlin/Java standards",
-        "Delivered transformational observability, domain redesign and technical excellence work at Kuehne+Nagel",
+        "Led a 13-person JVM Chapter across 3 teams, driving knowledge sharing on Kotlin/Java practices",
         "Authored technical articles on the iO Digital tech hub covering architecture, observability, and AI-assisted development"
       ],
       "technologies": [
@@ -125,13 +121,13 @@
           "position": "Enterprise Integration Engineer",
           "startDate": "2026-09",
           "endDate": null,
-          "summary": "Designed and delivered a production enterprise integration platform on AWS for an ISO 13485 medical-device manufacturer, connecting PLM, ERP/MES, and service systems. The platform uses specification-first, tested GitOps workflows, with documentation designed to support ongoing handover.",
+          "summary": "Building an internal enterprise integration platform on AWS for an ISO 13485 medical-device manufacturer, connecting PLM, ERP/MES, and service systems.",
           "highlights": [
-            "Owned the technical design and implementation as a one-person engineering team, with architecture, security, and platform governance and review provided by the client's teams",
+            "Owned the technical design and implementation as a one-person engineering team, aligning internal teams on architecture, security, and platform governance",
             "Architected and built a self-hosted n8n platform with queue mode on AWS provisioned with OpenTofu",
             "Designed and implemented a GitOps pipeline in which publishing a workflow opens a GitLab merge request, automated tests gate the merge, and a protected manual deployment promotes changes between separate AWS environments",
-            "Built GitLab CI testing with ephemeral n8n instances, WireMock stubs, and Postman CLI collections on merge requests and branches, retaining results as pipeline artifacts",
-            "Used specification-first development for infrastructure, idempotent & loop-safe synchronization workflows, the specifications also serve as implementation guidance and handover documentation"
+            "Apply specification-first development to infrastructure and idempotent, loop-safe synchronization workflows. The specifications double as handover documentation",
+            "Built GitLab CI testing with ephemeral n8n instances, WireMock stubs, and Postman CLI collections on merge requests and branches, retaining results as pipeline artifacts"
           ],
           "technologies": [
             "Solution Architecture",
@@ -157,13 +153,15 @@
           "position": "Senior Software Engineer",
           "startDate": "2024-08",
           "endDate": "2026-06",
-          "summary": "Co-led domain model redesign to align the codebase with business concepts, extracting core logic into bounded contexts and enforcing hexagonal architecture boundaries. Designed and implemented application-level observability using OpenTelemetry and business-relevant metrics, dashboards, and alerting. Promoted test-first practices, contributed to engineering standards, and took DevOps ownership of deployments, monitoring, and production stability. Applied AI-assisted development within the organisation's data-governance requirements.",
+          "summary": "Domain redesign, observability, and production ownership.",
           "highlights": [
-            "Applied AI-assisted development in day-to-day engineering while respecting organisational data-governance requirements",
-            "Designed application-level observability with business-relevant metrics and KPIs, Prometheus dashboards, GCP Alert Policies, and critical alerts routed to MS Teams",
-            "Co-led a DDD-based redesign of a scattered monorepo, identifying bounded contexts, extracting core domain logic, and enforcing hexagonal architecture boundaries",
             "Initiated a quality meetup that became the starting point for cross-team architectural standards adopted platform-wide",
-            "Collaborated with DevOps on the GitLab migration, establishing repository structures and CI/CD pipelines for multiple services"
+            "Introduced application-level observability so the team detects incidents early instead of hearing about them from other teams; error rates fell and trust in the software grew",
+            "Co-led a DDD redesign of a scattered monorepo with bounded contexts and hexagonal architecture boundaries, speeding up development, releases, and onboarding of new aggregates",
+            "Built business-relevant metrics and KPIs with OpenTelemetry, Prometheus dashboards, and GCP Alert Policies, routing critical alerts to MS Teams",
+            "Took DevOps ownership of deployments, monitoring, and production stability, and promoted test-first practices",
+            "Collaborated with DevOps on the GitLab migration, establishing repository structures and CI/CD pipelines for multiple services",
+            "Applied AI-assisted development within the organisation's data-governance requirements"
           ],
           "technologies": [
             "Kotlin",
@@ -184,14 +182,15 @@
       "position": "Senior Software Developer",
       "startDate": "2018-11",
       "endDate": "2024-03",
-      "summary": "Built and maintained high-availability systems at scale using Java, Kotlin, Google Pub/Sub, Kubernetes, and GitLab CI/CD. Worked with the engineering team on the design and implementation of an event-driven chat architecture, and contributed to cross-domain service design through the Architecture Circle. Also guided engineers through onboarding and helped establish team engineering standards.",
+      "summary": "High-availability, event-driven systems at scale, and cross-domain service design.",
       "highlights": [
-        "Co-designed and implemented a chat architecture with the engineering team, using a routing and enriching gateway and an adapter that decoupled the platform from its third-party chat provider, with fallback to human customer service",
+        "Maintained services handling ~180 req/s (~300 at peak), with autoscaling absorbing 30% yearly growth with no code changes",
+        "Co-designed an event-driven chat architecture: a routing and enriching gateway plus an adapter that decoupled the platform from its third-party chat provider, with fallback to human customer service",
+        "Reviewed service designs across multiple domains as an Architecture Circle member, promoting consistent patterns and reducing cross-team integration failures",
+        "Facilitated cross-domain planning to align technical roadmaps with bounded-context boundaries",
         "Worked on modernising legacy monolithic systems into scalable architectures designed to handle peak sales traffic",
         "Helped establish code-review standards and test-first practices to improve engineering quality and production stability",
-        "Guided engineers through onboarding, supporting knowledge transfer and time-to-productivity",
-        "Facilitated cross-domain planning to align technical roadmaps with bounded-context boundaries",
-        "Reviewed service designs across multiple domains as an Architecture Circle member, promoting consistent patterns and reducing cross-team integration failures"
+        "Guided engineers through onboarding, supporting knowledge transfer and time-to-productivity"
       ],
       "technologies": [
         "Java",
@@ -212,11 +211,10 @@
       "position": "Java Developer",
       "startDate": "2017-09",
       "endDate": "2018-10",
-      "summary": "Part of the strategic arm of Vodafone Group. Focused on digitalizing B2B client onboarding and integrating Cortex workflows into existing platforms. Worked closely with cross-functional teams to automate real-time business processes and expose capabilities to enterprise clients.",
+      "summary": "B2B onboarding digitalization and workflow automation within Vodafone Group's strategic arm.",
       "highlights": [
         "Digitalized B2B onboarding and technical support processes, reducing manual intervention for enterprise clients",
-        "Integrated Cortex workflow engine into existing platforms, exposing automation capabilities to B2B customers",
-        "Collaborated with cross-functional team to automate real-time business processes, cutting average ticket resolution time"
+        "Integrated the Cortex workflow engine into existing platforms to automate real-time business processes, cutting average ticket resolution time"
       ],
       "technologies": [
         "Java",
@@ -230,11 +228,10 @@
       "position": "Senior Java Developer",
       "startDate": "2016-08",
       "endDate": "2017-08",
-      "summary": "Worked on Extranet, a high-performance retail platform with four independently communicating modules. Drove modernization efforts including migration from Java 6 to 8, deploying to JBoss, moved the team from SVN to Git, and established test-driven development as standard practice.",
+      "summary": "Modernization of Extranet, a high-performance retail platform.",
       "highlights": [
-        "Led platform migration from Java 6 to Java 8, ensuring backward compatibility and better response times",
-        "Migrated to JBoss application server, reducing deployment complexity and simplifying maintainability",
-        "Migrated team from SVN to Git, establishing branching strategy and CI practices that reduced merge conflicts",
+        "Led the migration from Java 6 to Java 8 and to JBoss, improving response times and simplifying deployment",
+        "Moved the team from SVN to Git with a new branching strategy and CI practices, reducing merge conflicts",
         "Established Test-Driven Development as standard practice, increasing test coverage and improving code quality"
       ],
       "technologies": [
@@ -250,11 +247,10 @@
       "position": "Software Developer",
       "startDate": "2014-04",
       "endDate": "2015-07",
-      "summary": "Early-career work at a startup delivering editorial management tools for news agencies and government systems. Covered the full cycle from requirements gathering to on-site customer training. Built a suite of web-based tools that served news organisations and government agencies across different countries.",
+      "summary": "Editorial management tools for news agencies and government systems at a startup.",
       "highlights": [
-        "Built and deployed editorial management tools for news agencies, and management systems for government sector",
-        "Conducted on-site customer training and configuration across multiple countries, achieving high client adoption",
-        "Worked full project lifecycle from requirements to production support, establishing foundation for end-to-end ownership that shaped later architectural thinking"
+        "Built and deployed editorial and government management tools, owning the lifecycle from requirements to production support",
+        "Conducted on-site customer training and configuration across multiple countries, achieving high client adoption"
       ],
       "technologies": [
         "Java",
