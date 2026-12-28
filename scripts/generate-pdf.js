@@ -226,7 +226,6 @@ function buildATSHtml(data) {
 
     const pdfPath = path.join(__dirname, '../build/assets/Mohamed_Elmedany_Staff_level_Software_Engineer.pdf');
     fs.mkdirSync(path.dirname(pdfPath), {recursive: true});
-    fs.writeFileSync('debug.html', html);
 
     await page.pdf({
         path: pdfPath,
