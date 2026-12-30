@@ -31,6 +31,7 @@
         "Domain-Driven Design",
         "Distributed Systems",
         "Microservices",
+        "CQRS",
         "Event-Driven Architecture",
         "Scalability",
         "Resilience",
@@ -52,7 +53,7 @@
         "Quarkus",
         "Ktor",
         "Hibernate",
-        "Axon",
+        "Axon Framework",
         "LangChain4j"
       ],
       "cloud": [
@@ -166,14 +167,15 @@
           ],
           "technologies": [
             "Kotlin",
+            "Axon Framework",
+            "CQRS",
+            "PostgreSQL",
             "GCP",
             "Kubernetes",
             "Docker",
-            "PostgreSQL",
             "Terraform",
             "OpenTelemetry",
-            "Prometheus",
-            "Axon"
+            "Prometheus"
           ]
         }
       ]

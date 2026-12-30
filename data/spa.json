@@ -120,7 +120,8 @@
           "GCP",
           "Alert Policies",
           "Kotlin",
-          "Axon Framework"
+          "Axon Framework",
+          "CQRS"
         ]
       },
       {
@@ -144,6 +145,7 @@
         "technologies": [
           "Domain-Driven Design",
           "Hexagonal Architecture",
+          "CQRS",
           "Kotlin",
           "Axon Framework",
           "PostgreSQL"
